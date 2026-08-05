@@ -1,0 +1,14 @@
+#include<stdio.h>
+#include<conio.h>
+#include<math.h>
+void main()
+{
+    int x,y;
+    float r, theeta;
+    clrscr();
+    printf("Enter cartesian coordinate : ");
+    scanf("%d%d", &x, &y);
+    r = sqrt(x*x + y*y);
+theeta=atan(y/x);
+printf("\n value of r=%g \t value of theeta=%g",r,theeta);
+getch();}
